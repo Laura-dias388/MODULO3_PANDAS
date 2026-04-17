@@ -1,3 +1,5 @@
+#Criar via programa em python um arquivo CSV chamado produtos.csv...
+
 import csv
 
 dados = [

@@ -1,3 +1,5 @@
+#Criar um novo arquivo CSV chamado produtos_desconto.csv...
+
 import csv
 
 with open("produtos.csv", mode="r", newline="") as arquivo_csv:

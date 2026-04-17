@@ -1,5 +1,4 @@
-import pandas as pd
-
+#Criar um programa em python que leia o arquivo notas.txt criado anteriormente
 # arquivo = open("notas.txt", "r")
 
 #conteudo = arquivo.read()#Lê o arquivo inteiro.
